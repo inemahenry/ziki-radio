@@ -1,0 +1,226 @@
+.za {
+  min-height: 100svh;
+  background: #090b0a;
+  color: #fafbf8;
+  --line: #2a2e2b;
+  --soft: #aeb5af;
+  --surface: #131614;
+  --accent: #c2fa00;
+  line-height: 1.45;
+}
+.za :is(h1,h2,strong,small,code) { overflow-wrap: anywhere; }
+.za h1,.za h2 { font-weight: 680; line-height: 1.14; letter-spacing: -.035em; }
+.za h1 { font-size: clamp(30px, 3vw, 42px); }
+.za h2 { font-size: 21px; }
+.za a { color: var(--soft); }
+.za a:hover { color: var(--accent); }
+.za button,.za input,.za select {
+  padding: 11px 15px;
+  min-height: 44px;
+  border-radius: 11px;
+  border: 1px solid var(--line);
+  color: #f7f9f5;
+  background: #1d211e;
+  font: inherit;
+  font-size: 15px;
+  max-width: 100%;
+  min-width: 0;
+}
+.za button { gap: 9px; font-weight: 550; overflow-wrap: anywhere; }
+.za button:hover:not(:disabled) { background: #303630; }
+.za button:disabled { opacity: .5; cursor: not-allowed; }
+.za input,.za select { background: #0c0f0d; width: 100%; }
+.za select { width: auto; cursor: pointer; }
+.za :is(input,select):focus { outline: 1px solid var(--accent); outline-offset: 1px; }
+.za input::placeholder { color: #8d978f; }
+.za label { display: grid; gap: 8px; min-width: 0; font-size: 15px; font-weight: 550; }
+.za .za-check { display: flex; align-items: center; min-height: 45px; }
+.za .za-check input { width: 18px; accent-color: var(--accent); min-height: 18px; }
+.za .za-primary { background: var(--accent); color: #0c1003; border-color: transparent; font-weight: 700; }
+.za .za-primary:hover:not(:disabled) { background: #d7ff53; }
+.za .za-danger { color: #ffaca4; }
+.za small { display: block; color: var(--soft); font-size: 14px; }
+.za-kicker {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+}
+.za-login { min-height: 100svh; display: grid; grid-template-columns: 1.2fr 1fr; padding: 18px; }
+.za-studio {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(30px, 4vw, 80px);
+  border-radius: 24px;
+  background: linear-gradient(150deg,#080a08a6, transparent 45%),linear-gradient(0deg,#070908ed,transparent 58%),
+    url('../assets/microphone.jpg') 77% center / cover;
+  border: 1px solid var(--line);
+}
+.za-studio .logo { width: clamp(120px, 10vw, 180px); }
+.za-studio h1 { font-size: clamp(50px, 6vw, 100px); font-weight: 770; margin-top: 8px; letter-spacing: -.055em; }
+.za-auth { display: grid; place-items: center; padding: 44px 7%; }
+.za-auth form { width: min(100%, 392px); }
+.za-auth h2 { font-size: clamp(42px, 4vw, 60px); margin: 12px 0; }
+.za-auth p { color: var(--soft); }
+.za-auth label { margin: 24px 0; }
+.za-auth input,.za-auth button { min-height: 52px; border-radius: 13px; }
+.za-auth button { width: 100%; font-size: 17px; }
+.za-auth a { display: block; margin-top: 28px; font-size: 15px; }
+.za-setup { background: #151914; border: 1px solid var(--line); padding: 16px; margin-top: 20px; font-size: 14px; border-radius: 12px; }
+.za-setup strong { display: block; margin-bottom: 5px; }
+.za-layout { min-height: 100svh; display: grid; grid-template-columns: 242px minmax(0,1fr); }
+.za-rail {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  align-self: start;
+  overflow-y: auto;
+  height: 100svh;
+  background: #0e100f;
+  border-right: 1px solid #222522;
+  padding: 30px 20px;
+  gap: 52px;
+}
+.za-brand { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.za-brand .logo { width: 115px; }
+.za-brand span { padding: 3px 7px; border: 1px solid #424d24; border-radius: 5px; color: var(--accent); font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.za-rail nav { display: grid; gap: 6px; }
+.za-rail nav button {
+  gap: 14px;
+  border: 0;
+  background: transparent;
+  color: #c4cac5;
+  justify-content: start;
+  padding: 14px 18px;
+  font-size: 16px;
+  font-weight: 480;
+}
+.za-rail nav button[aria-current=page] { background: #252f11; color: var(--accent); font-weight: 620; }
+.za-listen { margin-top: auto; padding: 20px 14px 4px; border-top: 1px solid var(--line); }
+.za-top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 78px;
+  padding: 12px clamp(18px, 3vw, 56px);
+  border-bottom: 1px solid #222522;
+  font-size: 15px;
+}
+.za-status { display: inline-flex; align-items: center; gap: 10px; font-weight: 590; line-height: 1; }
+.za-status i { width: 9px; height: 9px; border-radius: 50%; background: #959994; }
+.za-status.on i { background: var(--accent); box-shadow: 0 0 10px #c2fa0050; }
+.za-user { margin-left: auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.za-top button { min-height: 38px; padding: 8px 14px; flex-shrink: 0; }
+.za-content { max-width: 1440px; width: 100%; margin: auto; padding: clamp(24px,3vw,54px); }
+.za-row,.za-item { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+.za-heading { margin-bottom: 28px; }
+.za-heading .za-kicker { display: block; margin-bottom: 7px; }
+.za-stack,.za-split,.za-metrics { display: grid; gap: clamp(16px,1.6vw,24px); grid-template-columns: minmax(0,1fr); }
+.za-split { grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; }
+.za-metrics { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.za-panel,.za-metrics article,.za-hero {
+  border-radius: 19px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: clamp(18px,2vw,28px);
+  min-width: 0;
+}
+.za-hero {
+  background: linear-gradient(90deg,#0e100ff5 0%,#101110b0 42%,#0e100f11 80%),
+    url('../assets/mixer.jpg') center 54% / cover;
+  padding: clamp(26px,3.5vw,60px);
+}
+.za-hero h2 { margin: 20px 0 8px; font-size: clamp(36px, 4vw, 62px); font-weight: 790; }
+.za-hero .za-status { font-size: 13px; text-transform: uppercase; letter-spacing: .11em; }
+.za-hero p { color: #e7e9e6; overflow-wrap: anywhere; }
+.za-hero .za-actions { margin-top: 25px; gap: 22px; }
+.za-hero a { color: #fff; font-weight: 520; }
+.za-metrics article { color: var(--soft); font-size: 15px; }
+.za-metrics svg { float: right; color: var(--accent); }
+.za-metrics strong { display: block; margin-top: 12px; font-size: clamp(26px,2.7vw,42px); color: white; line-height: 1.2; letter-spacing: -.03em; }
+.za-panel > .za-row:first-child { margin-bottom: 20px; }
+.za-details > div { display: flex; align-items: baseline; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; gap: 12px; }
+.za-details dt { color: var(--soft); }
+.za-details dd { text-align: right; overflow-wrap: anywhere; }
+.za-actions,.za-tools,.za-form,.za-tabs,.za-preview { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.za-controls button { flex: 1; }
+.za-rotation { margin-top: 20px; }
+.za-rotation select { width: 100%; text-overflow: ellipsis; }
+.za-note,.za-empty { color: var(--soft); font-size: 15px; margin: 18px 0 0; }
+.za-empty { border: 1px dashed #363b37; padding: 28px 14px; border-radius: 12px; text-align: center; }
+.za-count { color: var(--soft); }
+.za .za-warning,.za .za-notice,.za-progress { margin-bottom: 18px; background: #202916; color: #ddf5af; padding: 13px 16px; border: 1px solid #374525; border-radius: 12px; font-size: 15px; }
+.za .za-warning { color: #ffb5a9; background: #301a17; border-color: #5d3228; }
+.za-progress { position: fixed; right: 24px; bottom: 10px; z-index: 5; }
+.za .za-drop { min-height: 142px; width: 100%; border: 1px dashed #62733a; background: #191f13; flex-direction: column; color: var(--accent); font-size: 18px; }
+.za-drop small { font-weight: 400; }
+.za-tools > input { flex: 2 1 210px; }
+.za-tools form { flex: 1 1 245px; }
+.za-actions input { flex: 1 1 115px; }
+.za-tabs { margin: 15px 0; }
+.za-tabs button[aria-pressed=true] { border-color: #546829; color: var(--accent); background: #252f11; }
+.za-item { padding: 16px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.za-item:last-child { border: none; }
+.za-item > div,.za-item > span { min-width: 0; }
+.za-track { flex: 1 1 220px; }
+.za-item small { margin-top: 3px; }
+.za .za-item button { min-height: 38px; padding: 8px 12px; font-size: 14px; }
+.za-form { align-items: end; }
+.za-form label:not(.za-check) { flex: 1 1 164px; }
+.za-form select { width: 100%; }
+.za-editor,.za-preview { background: #0b0e0c; padding: 16px; border-radius: 12px; margin: 14px 0; }
+.za-preview audio { max-width: 100%; flex: 1 1 200px; height: 40px; }
+.za-order { cursor: grab; gap: 9px; }
+.za-order span { color: var(--soft); }
+.za-order strong { flex: 1; }
+.za-order .za-actions { gap: 4px; }
+.za-order + .za-primary { margin-top: 18px; }
+.za-graph { height: 148px; margin: 25px 0; display: flex; align-items: flex-end; gap: 4px; border-bottom: 1px solid #464d46; background: repeating-linear-gradient(#ffffff09 0 1px, transparent 1px 25%); }
+.za-graph i { flex: 1; min-width: 0; max-width: 40px; background: linear-gradient(var(--accent), #749a0a); border-radius: 5px 5px 0 0; }
+.za-log { justify-content: start; }
+.za-log time { font-size: 14px; font-variant-numeric: tabular-nums; color: var(--soft); }
+.za-log b { font-size: 12px; color: var(--accent); }
+.za-log strong { margin-left: auto; font-weight: 500; }
+
+@media (max-width: 1110px) {
+  .za-layout { grid-template-columns: 205px minmax(0,1fr); }
+  .za-rail { padding: 26px 12px; }
+  .za-rail .logo { width: 90px; }
+  .za-rail nav button { padding: 13px; }
+  .za-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .za-split { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 820px) {
+  .za-login { display: block; padding: 12px; }
+  .za-studio { min-height: 200px; background-position: 80% 50%; }
+  .za-studio .logo { width: 100px; }
+  .za-studio h1 { font-size: 38px; }
+  .za-auth { padding: 30px 12px; }
+  .za-layout { display: block; }
+  .za-rail { height: auto; position: static; padding: 20px 0 0; gap: 18px; border: none; }
+  .za-brand { justify-content: start; padding-left: 18px; }
+  .za-rail nav { display: flex; overflow-x: auto; padding: 0 14px 14px; }
+  .za-rail nav button { padding: 10px 13px; white-space: nowrap; min-width: max-content; gap: 8px; }
+  .za-listen { position: absolute; top: 22px; right: 18px; border: none; padding: 0; font-size: 14px; }
+  .za-top { min-height: 62px; gap: 14px; }
+  .za-content { padding: 24px 15px; }
+  .za-hero { background-position: 65% center; }
+  .za-heading { margin-bottom: 18px; }
+  .za-metrics { gap: 10px; }
+  .za-metrics article { padding: 16px; font-size: 14px; }
+  .za-metrics svg { display: none; }
+  .za-actions { gap: 6px; }
+  .za-form label:not(.za-check) { flex-basis: 100%; }
+  .za-log strong { width: 100%; }
+}
+@media (max-width: 430px) {
+  .za-hero { padding: 21px 17px; }
+  .za-panel { padding: 16px 13px; }
+  .za .za-order button { min-width: 34px; padding: 6px; }
+  .za-header,.za-status { font-size: 13px; }
+  .za-row.za-heading button { font-size: 14px; padding: 8px 10px; }
+  .za-studio { padding: 20px; min-height: 175px; }
+}

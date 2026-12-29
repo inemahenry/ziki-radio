@@ -1,8 +1,5 @@
 <?php
+declare(strict_types=1);
 
-header('Content-Type: application/json');
-
-echo json_encode([
-    'project' => 'ZIKI Radio',
-    'status' => 'Backend running'
-]);
+require __DIR__ . '/../src/Api.php';
+serve(__DIR__ . '/../config/database.local.php');
